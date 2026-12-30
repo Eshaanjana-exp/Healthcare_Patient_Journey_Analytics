@@ -1,0 +1,3 @@
+test,chi_square_statistic,degrees_of_freedom,p_value,interpretation,ongoing_mean_adherence,discontinued_mean_adherence,t_statistic
+Chi-square test: Region vs Treatment Initiation,0.36434106825158497,3.0,0.9475061622985415,No statistically significant association,,,
+Welch t-test: Adherence by Treatment Status,,,0.04093581474956777,Statistically significant difference,69.72985705003249,67.45344827586207,2.0549471478136003

@@ -1,0 +1,659 @@
+patient_id,region,age,treatment_type,treatment_delay_days
+P0154,North,29,SGLT2 Inhibitor,90
+P0224,East,56,DPP-4 Inhibitor,90
+P0319,East,56,DPP-4 Inhibitor,90
+P0686,West,65,DPP-4 Inhibitor,90
+P0815,West,40,Combination Therapy,90
+P0884,East,58,DPP-4 Inhibitor,90
+P0966,East,39,DPP-4 Inhibitor,90
+P0307,South,31,SGLT2 Inhibitor,89
+P0316,East,36,Combination Therapy,89
+P0612,East,57,Combination Therapy,89
+P0662,South,48,DPP-4 Inhibitor,89
+P0899,East,77,DPP-4 Inhibitor,89
+P0025,North,62,SGLT2 Inhibitor,88
+P0034,West,51,SGLT2 Inhibitor,88
+P0036,West,52,Metformin,88
+P0386,East,58,SGLT2 Inhibitor,88
+P0433,West,74,Combination Therapy,88
+P0505,North,59,SGLT2 Inhibitor,88
+P0680,South,46,Metformin,88
+P0773,South,52,SGLT2 Inhibitor,88
+P0783,South,80,SGLT2 Inhibitor,88
+P0797,North,35,SGLT2 Inhibitor,88
+P0002,West,76,Metformin,87
+P0262,West,35,Metformin,87
+P0471,South,47,DPP-4 Inhibitor,87
+P0616,West,68,DPP-4 Inhibitor,87
+P0683,West,73,Combination Therapy,87
+P0720,East,67,Combination Therapy,87
+P0828,West,32,SGLT2 Inhibitor,87
+P0829,South,52,Metformin,87
+P0969,West,66,Metformin,87
+P0097,West,69,Metformin,86
+P0117,South,48,SGLT2 Inhibitor,86
+P0266,East,48,DPP-4 Inhibitor,86
+P0635,East,75,Metformin,86
+P0825,West,48,DPP-4 Inhibitor,86
+P0130,North,31,Metformin,85
+P0148,West,59,SGLT2 Inhibitor,85
+P0206,North,51,Combination Therapy,85
+P0467,North,40,Metformin,85
+P0520,South,50,DPP-4 Inhibitor,85
+P0614,South,34,DPP-4 Inhibitor,85
+P0155,South,50,SGLT2 Inhibitor,84
+P0296,East,64,Combination Therapy,84
+P0379,South,62,Metformin,84
+P0432,East,48,SGLT2 Inhibitor,84
+P0487,West,39,Metformin,84
+P0755,South,60,Metformin,84
+P0038,West,39,DPP-4 Inhibitor,83
+P0220,West,68,Combination Therapy,83
+P0342,West,59,SGLT2 Inhibitor,83
+P0358,North,28,SGLT2 Inhibitor,83
+P0457,South,49,Combination Therapy,83
+P0513,West,54,Metformin,83
+P0551,North,61,DPP-4 Inhibitor,83
+P0642,East,35,DPP-4 Inhibitor,83
+P0689,South,33,SGLT2 Inhibitor,83
+P0738,East,26,Combination Therapy,83
+P0759,North,68,Combination Therapy,83
+P0891,North,30,SGLT2 Inhibitor,83
+P0985,West,77,SGLT2 Inhibitor,83
+P0019,East,46,Combination Therapy,82
+P0209,West,65,DPP-4 Inhibitor,82
+P0306,East,59,Metformin,82
+P0312,South,73,Combination Therapy,82
+P0340,North,64,Combination Therapy,82
+P0421,North,47,Combination Therapy,82
+P0947,West,26,DPP-4 Inhibitor,82
+P0012,North,35,DPP-4 Inhibitor,81
+P0042,East,79,Metformin,81
+P0168,East,63,Combination Therapy,81
+P0271,West,46,Combination Therapy,81
+P0299,South,52,DPP-4 Inhibitor,81
+P0327,North,27,SGLT2 Inhibitor,81
+P0434,East,56,DPP-4 Inhibitor,81
+P0495,West,68,Metformin,81
+P0564,East,40,Combination Therapy,81
+P0710,East,69,SGLT2 Inhibitor,81
+P0819,West,34,Combination Therapy,81
+P0869,West,78,DPP-4 Inhibitor,81
+P0893,South,41,SGLT2 Inhibitor,81
+P0197,South,44,Metformin,80
+P0376,North,70,DPP-4 Inhibitor,80
+P0591,West,48,DPP-4 Inhibitor,80
+P0144,South,46,SGLT2 Inhibitor,79
+P0164,South,66,Combination Therapy,79
+P0371,North,36,SGLT2 Inhibitor,79
+P0439,South,51,Metformin,79
+P0573,West,61,Combination Therapy,79
+P0618,North,37,DPP-4 Inhibitor,79
+P0700,West,59,Combination Therapy,79
+P0892,North,52,Metformin,79
+P0010,West,47,DPP-4 Inhibitor,78
+P0101,North,48,DPP-4 Inhibitor,78
+P0322,North,65,Metformin,78
+P0401,West,52,Metformin,78
+P0597,North,56,SGLT2 Inhibitor,78
+P0035,East,66,Combination Therapy,77
+P0044,West,27,Metformin,77
+P0364,North,80,SGLT2 Inhibitor,77
+P0414,East,77,Combination Therapy,77
+P0787,South,30,Combination Therapy,77
+P0826,South,52,DPP-4 Inhibitor,77
+P0857,West,71,DPP-4 Inhibitor,77
+P0005,East,67,Combination Therapy,76
+P0057,South,50,SGLT2 Inhibitor,76
+P0186,South,46,Combination Therapy,76
+P0362,South,72,SGLT2 Inhibitor,76
+P0599,West,44,DPP-4 Inhibitor,76
+P0764,South,50,SGLT2 Inhibitor,76
+P0896,East,29,Metformin,76
+P0942,South,47,DPP-4 Inhibitor,76
+P0994,East,47,DPP-4 Inhibitor,76
+P0030,West,46,DPP-4 Inhibitor,75
+P0609,West,36,Metformin,75
+P0955,West,58,Metformin,75
+P0974,West,28,Metformin,75
+P0061,West,52,SGLT2 Inhibitor,74
+P0135,West,57,Combination Therapy,74
+P0497,East,63,SGLT2 Inhibitor,74
+P0529,South,25,Metformin,74
+P0563,East,36,SGLT2 Inhibitor,74
+P0794,East,40,Combination Therapy,74
+P0843,South,57,Metformin,74
+P0926,South,50,Metformin,74
+P0934,East,78,Metformin,74
+P0084,West,58,Metformin,73
+P0198,South,54,Metformin,73
+P0205,North,25,Metformin,73
+P0215,West,33,Combination Therapy,73
+P0526,West,36,Combination Therapy,73
+P0766,East,63,SGLT2 Inhibitor,73
+P0807,East,38,Metformin,73
+P0925,South,63,Combination Therapy,73
+P0940,East,72,DPP-4 Inhibitor,73
+P0004,South,39,Metformin,72
+P0108,West,69,Combination Therapy,72
+P0218,West,75,DPP-4 Inhibitor,72
+P0336,North,73,Combination Therapy,72
+P0389,East,57,SGLT2 Inhibitor,72
+P0399,East,41,Combination Therapy,72
+P0717,East,59,Combination Therapy,72
+P0781,North,73,Metformin,72
+P0818,South,36,DPP-4 Inhibitor,72
+P0833,North,74,SGLT2 Inhibitor,72
+P0142,South,68,DPP-4 Inhibitor,71
+P0272,West,35,DPP-4 Inhibitor,71
+P0275,North,57,Metformin,71
+P0286,South,43,DPP-4 Inhibitor,71
+P0547,East,36,Combination Therapy,71
+P0728,North,41,SGLT2 Inhibitor,71
+P0930,South,27,Metformin,71
+P0939,West,41,Metformin,71
+P0331,North,80,SGLT2 Inhibitor,70
+P0353,West,59,DPP-4 Inhibitor,70
+P0519,East,79,SGLT2 Inhibitor,70
+P0704,South,45,SGLT2 Inhibitor,70
+P0802,South,44,Combination Therapy,70
+P0011,East,35,Combination Therapy,69
+P0023,East,68,SGLT2 Inhibitor,69
+P0671,East,49,Combination Therapy,69
+P0696,East,71,Combination Therapy,69
+P0729,West,62,Combination Therapy,69
+P0963,West,62,Metformin,69
+P0369,North,57,Combination Therapy,68
+P0413,North,70,Combination Therapy,68
+P0445,South,57,Combination Therapy,68
+P0675,South,41,Metformin,68
+P0740,East,53,Metformin,68
+P0760,South,78,Metformin,68
+P0902,North,77,Metformin,68
+P0239,East,80,SGLT2 Inhibitor,67
+P0481,South,46,Metformin,67
+P0555,North,52,Metformin,67
+P0814,West,27,SGLT2 Inhibitor,67
+P0886,North,59,SGLT2 Inhibitor,67
+P0917,South,25,DPP-4 Inhibitor,67
+P0953,East,62,SGLT2 Inhibitor,67
+P0269,West,58,Combination Therapy,66
+P0370,North,72,DPP-4 Inhibitor,66
+P0412,North,73,SGLT2 Inhibitor,66
+P0463,South,44,Combination Therapy,66
+P0511,North,74,DPP-4 Inhibitor,66
+P0543,East,46,DPP-4 Inhibitor,66
+P0681,East,37,Metformin,66
+P0682,West,43,SGLT2 Inhibitor,66
+P0730,South,31,DPP-4 Inhibitor,66
+P0091,West,32,SGLT2 Inhibitor,65
+P0102,South,50,DPP-4 Inhibitor,65
+P0378,South,62,Combination Therapy,65
+P0437,North,47,DPP-4 Inhibitor,65
+P0485,East,66,Combination Therapy,65
+P0559,East,54,Metformin,65
+P0768,East,69,Metformin,65
+P0216,North,61,Metformin,64
+P0277,East,30,SGLT2 Inhibitor,64
+P0291,South,65,SGLT2 Inhibitor,64
+P0311,South,76,SGLT2 Inhibitor,64
+P0517,West,43,SGLT2 Inhibitor,64
+P0531,North,58,SGLT2 Inhibitor,64
+P0579,North,58,SGLT2 Inhibitor,64
+P0580,South,76,DPP-4 Inhibitor,64
+P0582,West,34,DPP-4 Inhibitor,64
+P0647,North,45,Combination Therapy,64
+P0736,West,74,SGLT2 Inhibitor,64
+P0901,East,61,SGLT2 Inhibitor,64
+P0924,North,32,Metformin,64
+P0980,South,44,Combination Therapy,64
+P0983,South,58,DPP-4 Inhibitor,64
+P0996,East,40,SGLT2 Inhibitor,64
+P0219,West,66,Combination Therapy,63
+P0374,West,79,Metformin,63
+P0411,East,53,Combination Therapy,63
+P0839,West,51,Combination Therapy,63
+P0072,East,64,Combination Therapy,62
+P0177,South,69,Combination Therapy,62
+P0233,North,63,Combination Therapy,62
+P0318,West,61,Combination Therapy,62
+P0548,North,50,Combination Therapy,62
+P0565,West,50,DPP-4 Inhibitor,62
+P0568,South,45,Combination Therapy,62
+P0632,North,34,DPP-4 Inhibitor,62
+P0640,South,74,Combination Therapy,62
+P0670,North,47,SGLT2 Inhibitor,62
+P0722,North,42,SGLT2 Inhibitor,62
+P0888,West,45,SGLT2 Inhibitor,62
+P0191,West,77,Metformin,61
+P0263,South,80,SGLT2 Inhibitor,61
+P0289,West,31,DPP-4 Inhibitor,61
+P0341,West,44,SGLT2 Inhibitor,61
+P0489,West,67,SGLT2 Inhibitor,61
+P0601,West,36,DPP-4 Inhibitor,61
+P0904,West,34,SGLT2 Inhibitor,61
+P0928,North,78,Metformin,61
+P0064,South,68,Combination Therapy,60
+P0146,East,59,DPP-4 Inhibitor,60
+P0162,South,39,SGLT2 Inhibitor,60
+P0212,West,30,Combination Therapy,60
+P0276,North,33,Metformin,60
+P0313,East,26,Metformin,60
+P0716,North,29,SGLT2 Inhibitor,60
+P0972,North,29,Metformin,60
+P0979,East,41,Metformin,60
+P0039,South,71,SGLT2 Inhibitor,59
+P0153,East,25,Metformin,59
+P0268,West,76,Metformin,59
+P0338,East,60,Metformin,59
+P0615,North,67,SGLT2 Inhibitor,59
+P0753,North,69,Combination Therapy,59
+P0841,West,41,SGLT2 Inhibitor,59
+P0871,North,42,DPP-4 Inhibitor,59
+P0440,South,66,Metformin,58
+P0442,West,50,Metformin,58
+P0533,North,78,DPP-4 Inhibitor,58
+P0810,North,25,SGLT2 Inhibitor,58
+P0820,East,56,SGLT2 Inhibitor,58
+P0834,South,52,DPP-4 Inhibitor,58
+P0971,East,41,Combination Therapy,58
+P0055,North,74,DPP-4 Inhibitor,57
+P0068,North,38,Metformin,57
+P0095,North,45,SGLT2 Inhibitor,57
+P0253,West,77,DPP-4 Inhibitor,57
+P0256,East,56,Combination Therapy,57
+P0435,East,71,Combination Therapy,57
+P0516,North,80,Combination Therapy,57
+P0777,North,25,DPP-4 Inhibitor,57
+P0845,North,44,Metformin,57
+P0134,East,58,DPP-4 Inhibitor,56
+P0182,South,37,DPP-4 Inhibitor,56
+P0210,North,27,SGLT2 Inhibitor,56
+P0769,North,37,Metformin,56
+P0809,West,55,DPP-4 Inhibitor,56
+P0914,North,69,Metformin,56
+P0223,North,78,DPP-4 Inhibitor,55
+P0250,South,25,SGLT2 Inhibitor,55
+P0657,North,60,Combination Therapy,55
+P0879,South,46,Metformin,55
+P0908,West,45,Combination Therapy,55
+P0085,West,34,Metformin,54
+P0174,East,61,SGLT2 Inhibitor,54
+P0178,East,39,Combination Therapy,54
+P0278,West,40,DPP-4 Inhibitor,54
+P0349,West,70,SGLT2 Inhibitor,54
+P0602,West,74,Metformin,54
+P0812,North,78,DPP-4 Inhibitor,54
+P0831,South,50,Combination Therapy,54
+P0933,West,25,SGLT2 Inhibitor,54
+P0062,South,71,Combination Therapy,53
+P0123,South,59,DPP-4 Inhibitor,53
+P0270,North,30,Combination Therapy,53
+P0390,South,52,Metformin,53
+P0709,West,63,SGLT2 Inhibitor,53
+P0714,South,38,Combination Therapy,53
+P0799,South,60,Metformin,53
+P0838,West,60,Combination Therapy,53
+P0235,South,27,Metformin,52
+P0570,North,60,DPP-4 Inhibitor,52
+P0664,South,56,SGLT2 Inhibitor,52
+P0870,South,25,Metformin,52
+P0936,East,29,Metformin,52
+P0203,North,63,Combination Therapy,51
+P0354,East,40,Metformin,51
+P0426,West,66,Metformin,51
+P0592,West,40,Metformin,51
+P0628,South,50,Combination Therapy,51
+P0795,North,78,DPP-4 Inhibitor,51
+P0900,South,47,SGLT2 Inhibitor,51
+P0907,South,41,Metformin,51
+P0280,North,27,SGLT2 Inhibitor,50
+P0500,West,69,Metformin,50
+P0767,North,27,DPP-4 Inhibitor,50
+P0780,West,52,DPP-4 Inhibitor,50
+P0837,North,65,SGLT2 Inhibitor,50
+P0126,North,66,Metformin,49
+P0188,North,26,DPP-4 Inhibitor,49
+P0189,South,66,DPP-4 Inhibitor,49
+P0377,South,54,DPP-4 Inhibitor,49
+P0406,West,30,SGLT2 Inhibitor,49
+P0417,West,57,SGLT2 Inhibitor,49
+P0477,West,47,DPP-4 Inhibitor,49
+P0691,East,52,Combination Therapy,49
+P0775,East,65,SGLT2 Inhibitor,49
+P0801,South,43,Combination Therapy,49
+P0986,West,26,Metformin,49
+P0111,North,31,Metformin,48
+P0199,North,35,DPP-4 Inhibitor,48
+P0346,South,49,Combination Therapy,48
+P0438,North,26,Metformin,48
+P0486,West,30,Metformin,48
+P0501,East,56,Combination Therapy,48
+P0669,West,37,DPP-4 Inhibitor,48
+P0690,East,31,Combination Therapy,48
+P0719,South,53,Combination Therapy,48
+P0745,East,72,Combination Therapy,48
+P0137,East,79,SGLT2 Inhibitor,47
+P0786,West,77,Metformin,47
+P0824,South,36,SGLT2 Inhibitor,47
+P0217,West,57,SGLT2 Inhibitor,46
+P0367,North,27,Metformin,46
+P0522,South,50,Metformin,46
+P0772,East,44,SGLT2 Inhibitor,46
+P0128,South,65,Combination Therapy,45
+P0315,South,72,Combination Therapy,45
+P0404,East,70,DPP-4 Inhibitor,45
+P0429,East,27,SGLT2 Inhibitor,45
+P0484,West,76,Combination Therapy,45
+P0502,South,76,Metformin,45
+P0556,North,29,SGLT2 Inhibitor,45
+P0625,South,59,Combination Therapy,45
+P0697,South,40,Combination Therapy,45
+P0711,West,77,Metformin,45
+P0811,West,77,SGLT2 Inhibitor,45
+P0813,South,78,SGLT2 Inhibitor,45
+P0827,West,77,Metformin,45
+P0848,South,72,DPP-4 Inhibitor,45
+P0987,North,37,Combination Therapy,45
+P0008,South,63,Combination Therapy,44
+P0334,North,76,DPP-4 Inhibitor,44
+P0875,South,35,DPP-4 Inhibitor,44
+P0876,North,45,Combination Therapy,44
+P0999,East,78,SGLT2 Inhibitor,44
+P0173,North,54,Combination Therapy,43
+P0453,West,79,SGLT2 Inhibitor,43
+P0649,West,34,Metformin,43
+P0660,East,63,DPP-4 Inhibitor,43
+P0789,West,69,Combination Therapy,43
+P0922,South,52,Metformin,43
+P0330,North,78,DPP-4 Inhibitor,42
+P0375,North,46,Metformin,42
+P0422,West,57,Metformin,42
+P0441,West,26,SGLT2 Inhibitor,42
+P0770,East,74,Combination Therapy,42
+P0027,West,45,Metformin,41
+P0080,West,53,Metformin,41
+P0384,West,51,Metformin,41
+P0569,East,63,SGLT2 Inhibitor,41
+P0571,North,57,Metformin,41
+P0731,North,70,Combination Therapy,41
+P0776,North,63,Combination Therapy,41
+P0897,South,62,Combination Therapy,41
+P0903,North,61,DPP-4 Inhibitor,41
+P0960,West,75,DPP-4 Inhibitor,41
+P0045,North,61,DPP-4 Inhibitor,40
+P0222,West,39,SGLT2 Inhibitor,40
+P0241,East,73,Combination Therapy,40
+P0407,North,59,DPP-4 Inhibitor,40
+P0911,North,70,Metformin,40
+P0950,North,63,Combination Therapy,40
+P0140,South,61,Metformin,39
+P0145,East,51,Metformin,39
+P0540,East,40,DPP-4 Inhibitor,39
+P0788,South,68,SGLT2 Inhibitor,39
+P0790,South,56,SGLT2 Inhibitor,39
+P0847,West,52,SGLT2 Inhibitor,39
+P0496,South,29,SGLT2 Inhibitor,38
+P0735,West,33,Combination Therapy,38
+P0840,East,78,SGLT2 Inhibitor,38
+P0858,East,49,DPP-4 Inhibitor,38
+P0075,South,30,Combination Therapy,37
+P0267,West,29,Combination Therapy,37
+P0446,East,33,DPP-4 Inhibitor,37
+P0450,North,63,Combination Therapy,37
+P0488,West,78,Metformin,37
+P0001,East,63,Metformin,36
+P0060,West,44,SGLT2 Inhibitor,36
+P0105,South,65,Combination Therapy,36
+P0131,North,33,Metformin,36
+P0282,West,60,Metformin,36
+P0785,North,62,Combination Therapy,36
+P0909,South,38,SGLT2 Inhibitor,36
+P0989,West,67,Metformin,36
+P0024,South,54,Combination Therapy,35
+P0403,North,53,SGLT2 Inhibitor,35
+P0482,North,46,SGLT2 Inhibitor,35
+P0515,South,41,DPP-4 Inhibitor,35
+P0752,West,49,DPP-4 Inhibitor,35
+P0761,South,63,Combination Therapy,35
+P0784,West,57,DPP-4 Inhibitor,35
+P0988,South,67,Combination Therapy,35
+P0086,East,60,DPP-4 Inhibitor,34
+P0606,North,75,Combination Therapy,34
+P0923,North,55,Metformin,34
+P0965,North,48,Combination Therapy,34
+P0234,East,26,Metformin,33
+P0883,East,57,DPP-4 Inhibitor,33
+P0066,North,71,Metformin,32
+P0167,West,56,DPP-4 Inhibitor,32
+P0309,East,50,SGLT2 Inhibitor,32
+P0360,South,38,DPP-4 Inhibitor,32
+P0425,South,49,Metformin,32
+P0530,North,71,DPP-4 Inhibitor,32
+P0572,North,54,Combination Therapy,32
+P0703,South,76,Metformin,32
+P0726,East,34,Combination Therapy,32
+P0774,South,32,DPP-4 Inhibitor,32
+P0817,South,35,SGLT2 Inhibitor,32
+P0865,South,29,SGLT2 Inhibitor,32
+P0898,North,27,Metformin,32
+P0119,South,75,SGLT2 Inhibitor,31
+P0150,West,71,Metformin,31
+P0169,West,73,DPP-4 Inhibitor,31
+P0302,North,47,Metformin,31
+P0352,South,78,Combination Therapy,31
+P0431,East,70,SGLT2 Inhibitor,31
+P0525,North,33,Metformin,31
+P0708,West,40,DPP-4 Inhibitor,31
+P0715,East,55,Combination Therapy,31
+P0800,North,59,DPP-4 Inhibitor,31
+P0849,North,53,Metformin,31
+P0957,East,54,SGLT2 Inhibitor,31
+P0058,East,77,Metformin,30
+P0246,North,47,Metformin,30
+P0288,North,56,Combination Therapy,30
+P0382,West,78,Combination Therapy,30
+P0473,South,52,Combination Therapy,30
+P0706,North,77,DPP-4 Inhibitor,30
+P0031,South,68,DPP-4 Inhibitor,29
+P0056,East,33,SGLT2 Inhibitor,29
+P0192,East,30,DPP-4 Inhibitor,29
+P0326,North,40,DPP-4 Inhibitor,29
+P0397,West,59,Combination Therapy,29
+P0620,West,55,DPP-4 Inhibitor,29
+P0693,West,55,SGLT2 Inhibitor,29
+P0973,North,53,Metformin,29
+P0991,South,35,Metformin,29
+P0028,North,57,DPP-4 Inhibitor,28
+P0051,East,42,Combination Therapy,28
+P0464,West,25,SGLT2 Inhibitor,28
+P0581,East,55,SGLT2 Inhibitor,28
+P0685,South,36,Metformin,28
+P0724,West,36,Metformin,28
+P0874,North,73,Combination Therapy,28
+P0895,West,55,Combination Therapy,28
+P0020,North,77,DPP-4 Inhibitor,27
+P0242,North,26,Metformin,27
+P0718,North,47,DPP-4 Inhibitor,27
+P0798,West,61,Combination Therapy,27
+P0821,East,40,SGLT2 Inhibitor,27
+P0478,East,46,SGLT2 Inhibitor,26
+P0534,South,72,Combination Therapy,26
+P0976,West,80,Metformin,26
+P0226,West,48,SGLT2 Inhibitor,25
+P0287,East,44,DPP-4 Inhibitor,25
+P0474,South,58,Combination Therapy,25
+P0611,East,25,Metformin,25
+P0721,West,35,Metformin,25
+P0751,North,31,SGLT2 Inhibitor,25
+P0067,North,59,Combination Therapy,24
+P0264,South,41,DPP-4 Inhibitor,24
+P0658,South,42,Metformin,24
+P0830,East,60,Metformin,24
+P0832,North,32,Combination Therapy,24
+P0981,North,48,SGLT2 Inhibitor,24
+P0228,North,76,DPP-4 Inhibitor,23
+P0644,South,80,Metformin,23
+P0656,South,72,SGLT2 Inhibitor,23
+P0763,North,34,Metformin,23
+P0792,East,71,DPP-4 Inhibitor,23
+P0935,North,68,Metformin,23
+P0993,West,71,SGLT2 Inhibitor,23
+P0073,West,28,Metformin,22
+P0183,West,56,Combination Therapy,22
+P0310,North,72,SGLT2 Inhibitor,22
+P0332,West,57,DPP-4 Inhibitor,22
+P0521,West,61,Combination Therapy,22
+P0560,South,70,SGLT2 Inhibitor,22
+P0679,West,49,SGLT2 Inhibitor,22
+P0739,East,29,DPP-4 Inhibitor,22
+P0853,East,30,Combination Therapy,22
+P0107,South,39,DPP-4 Inhibitor,21
+P0166,East,75,Combination Therapy,21
+P0243,East,26,Metformin,21
+P0598,West,51,DPP-4 Inhibitor,21
+P0881,West,73,DPP-4 Inhibitor,21
+P0990,East,72,SGLT2 Inhibitor,21
+P0043,South,76,SGLT2 Inhibitor,20
+P0078,East,28,Combination Therapy,20
+P0236,South,73,Metformin,20
+P0285,East,27,Combination Therapy,20
+P0466,North,70,SGLT2 Inhibitor,20
+P0469,South,36,Combination Therapy,20
+P0910,East,33,SGLT2 Inhibitor,20
+P0946,East,38,SGLT2 Inhibitor,20
+P0029,North,36,Combination Therapy,19
+P0151,South,38,SGLT2 Inhibitor,19
+P0251,North,43,DPP-4 Inhibitor,19
+P0335,East,35,Metformin,19
+P0594,West,26,DPP-4 Inhibitor,19
+P0610,South,27,Combination Therapy,19
+P0952,West,58,Metformin,19
+P0967,South,54,DPP-4 Inhibitor,19
+P0098,West,42,Metformin,18
+P0170,South,76,Metformin,18
+P0187,North,52,Combination Therapy,18
+P0415,West,55,SGLT2 Inhibitor,18
+P0504,South,71,DPP-4 Inhibitor,18
+P0634,West,58,DPP-4 Inhibitor,18
+P0651,West,33,Combination Therapy,18
+P0860,West,34,Metformin,18
+P0961,South,58,SGLT2 Inhibitor,18
+P0049,South,33,SGLT2 Inhibitor,17
+P0088,South,55,Combination Therapy,17
+P0455,North,59,Combination Therapy,17
+P0553,South,53,SGLT2 Inhibitor,17
+P0558,West,73,DPP-4 Inhibitor,17
+P0919,South,64,DPP-4 Inhibitor,17
+P0225,South,56,SGLT2 Inhibitor,16
+P0238,East,73,SGLT2 Inhibitor,16
+P0273,East,72,Combination Therapy,16
+P0692,West,38,DPP-4 Inhibitor,16
+P0887,West,25,DPP-4 Inhibitor,16
+P0915,North,37,SGLT2 Inhibitor,16
+P0344,North,49,Combination Therapy,15
+P0345,South,59,Combination Therapy,15
+P0366,West,31,SGLT2 Inhibitor,15
+P0398,North,73,DPP-4 Inhibitor,15
+P0492,South,32,Combination Therapy,15
+P0652,South,48,SGLT2 Inhibitor,15
+P0816,South,47,Metformin,15
+P0009,South,43,DPP-4 Inhibitor,14
+P0201,East,52,DPP-4 Inhibitor,14
+P0204,South,57,SGLT2 Inhibitor,14
+P0232,West,36,Combination Therapy,14
+P0396,East,28,DPP-4 Inhibitor,14
+P0585,West,25,Metformin,14
+P0750,North,41,SGLT2 Inhibitor,14
+P0779,North,37,Combination Therapy,14
+P0805,West,65,Metformin,14
+P0889,North,72,Metformin,14
+P0962,East,76,SGLT2 Inhibitor,14
+P0227,South,65,DPP-4 Inhibitor,13
+P0292,West,57,DPP-4 Inhibitor,13
+P0885,North,65,Metformin,13
+P0032,West,49,Combination Therapy,12
+P0070,East,60,Metformin,12
+P0214,East,51,SGLT2 Inhibitor,12
+P0221,West,48,Metformin,12
+P0259,East,79,Metformin,12
+P0265,East,62,Combination Therapy,12
+P0387,South,45,Metformin,12
+P0483,North,73,Combination Therapy,12
+P0535,West,49,Combination Therapy,12
+P0756,East,30,Metformin,12
+P0778,West,27,SGLT2 Inhibitor,12
+P0872,North,56,Metformin,12
+P0977,South,41,SGLT2 Inhibitor,12
+P0984,East,30,Metformin,12
+P0997,South,55,Metformin,12
+P0046,South,75,Metformin,11
+P0518,North,52,DPP-4 Inhibitor,11
+P0557,East,71,DPP-4 Inhibitor,11
+P0631,South,50,DPP-4 Inhibitor,11
+P0089,North,72,DPP-4 Inhibitor,10
+P0247,South,61,Combination Therapy,10
+P0294,East,63,SGLT2 Inhibitor,10
+P0418,North,76,DPP-4 Inhibitor,10
+P0420,West,56,Combination Therapy,10
+P0428,West,78,SGLT2 Inhibitor,10
+P0523,East,77,Metformin,10
+P0567,North,72,Combination Therapy,10
+P0590,South,40,DPP-4 Inhibitor,10
+P0956,South,42,Combination Therapy,10
+P0082,West,50,SGLT2 Inhibitor,9
+P0405,North,77,Combination Therapy,9
+P0449,West,72,DPP-4 Inhibitor,9
+P0494,North,68,Combination Therapy,9
+P0499,North,30,DPP-4 Inhibitor,9
+P0507,South,64,SGLT2 Inhibitor,9
+P0702,West,49,SGLT2 Inhibitor,9
+P0744,West,32,SGLT2 Inhibitor,9
+P0873,South,71,DPP-4 Inhibitor,9
+P0065,West,32,Metformin,8
+P0081,North,42,SGLT2 Inhibitor,8
+P0308,South,40,DPP-4 Inhibitor,8
+P0372,South,75,Metformin,8
+P0613,East,64,Combination Therapy,8
+P0677,West,44,Metformin,8
+P0757,North,55,Combination Therapy,8
+P0160,South,33,Combination Therapy,7
+P0230,East,73,Metformin,7
+P0409,North,61,Metformin,7
+P0479,West,75,DPP-4 Inhibitor,7
+P0493,East,77,Metformin,7
+P0589,South,28,Combination Therapy,7
+P0636,West,65,SGLT2 Inhibitor,7
+P0014,West,77,Metformin,6
+P0112,North,33,SGLT2 Inhibitor,6
+P0444,South,64,SGLT2 Inhibitor,6
+P0509,South,40,SGLT2 Inhibitor,6
+P0595,North,73,Metformin,6
+P0732,North,37,Combination Therapy,6
+P0927,West,58,Metformin,6
+P0003,West,53,Combination Therapy,5
+P0133,East,36,DPP-4 Inhibitor,5
+P0328,North,44,Combination Therapy,5
+P0351,West,26,DPP-4 Inhibitor,5
+P0688,South,36,Combination Therapy,5
+P0982,West,29,SGLT2 Inhibitor,5
+P0132,North,32,DPP-4 Inhibitor,4
+P0524,East,47,SGLT2 Inhibitor,4
+P0546,South,27,Combination Therapy,4
+P0562,East,29,Metformin,4
+P0368,West,41,DPP-4 Inhibitor,3
+P0490,South,61,Metformin,3
+P0733,North,64,SGLT2 Inhibitor,3
+P0748,South,46,DPP-4 Inhibitor,3
+P0878,East,49,Combination Therapy,3
+P0207,North,76,DPP-4 Inhibitor,2
+P0293,North,64,Combination Therapy,2
+P0654,South,73,SGLT2 Inhibitor,2
+P0747,North,25,Combination Therapy,2
+P0906,North,43,Metformin,2
+P0244,South,52,SGLT2 Inhibitor,1
+P0284,South,50,DPP-4 Inhibitor,1
+P0416,East,59,Metformin,1
+P0638,East,28,SGLT2 Inhibitor,1
+P0659,West,73,SGLT2 Inhibitor,1
+P0998,East,35,Combination Therapy,1

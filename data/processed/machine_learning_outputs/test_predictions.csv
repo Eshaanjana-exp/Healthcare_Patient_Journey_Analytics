@@ -1,0 +1,133 @@
+age,gender,region,risk_category,treatment_type,treatment_delay_days,actual_discontinued,predicted_discontinued,discontinuation_probability
+74,Female,West,High,Combination Therapy,88,0,0,0.3979688218173203
+56,Female,East,Medium,DPP-4 Inhibitor,90,0,1,0.5259944674439301
+62,Female,South,High,Combination Therapy,65,0,0,0.4327121590772001
+55,Male,North,Medium,Metformin,34,0,1,0.5354147196569157
+58,Male,West,Medium,Combination Therapy,66,0,0,0.4741868302932446
+33,Male,East,Low,SGLT2 Inhibitor,20,0,1,0.5943989987755801
+36,Male,South,Low,Combination Therapy,5,0,1,0.576064222485012
+67,Female,West,High,Metformin,36,1,0,0.3872472377958793
+68,Female,West,High,Combination Therapy,83,0,0,0.3943104958592357
+27,Female,North,Low,SGLT2 Inhibitor,81,1,1,0.514829574172452
+48,Male,East,Medium,DPP-4 Inhibitor,86,1,1,0.5014341667114868
+33,Male,South,Low,Combination Therapy,7,0,1,0.5692277825612588
+60,Male,East,High,Metformin,24,0,0,0.47906038809554996
+78,Male,East,High,SGLT2 Inhibitor,38,1,1,0.5120009390419398
+64,Male,South,High,SGLT2 Inhibitor,9,0,0,0.4438737693909812
+58,Male,West,Medium,Metformin,73,0,0,0.4084976079194862
+59,Female,East,Medium,Metformin,1,0,1,0.6124745995337175
+58,Female,East,Medium,SGLT2 Inhibitor,88,0,1,0.5350901077826336
+48,Male,North,Medium,SGLT2 Inhibitor,24,0,1,0.5558343411548257
+77,Female,East,High,Combination Therapy,77,1,1,0.5213941043969347
+40,Male,South,Low,DPP-4 Inhibitor,8,0,1,0.5373312836561716
+31,Female,East,Low,Combination Therapy,48,0,1,0.6137461434002699
+54,Male,South,Medium,Metformin,73,0,0,0.43038270138605356
+66,Male,East,High,Combination Therapy,65,0,1,0.5011112779596483
+78,Female,East,High,SGLT2 Inhibitor,44,0,1,0.521706659832032
+30,Male,East,Low,SGLT2 Inhibitor,64,0,1,0.5411263478605691
+30,Male,East,Low,DPP-4 Inhibitor,29,0,1,0.57634663837905
+30,Male,North,Low,DPP-4 Inhibitor,9,0,1,0.5798292843718051
+62,Female,West,High,Metformin,69,0,0,0.34542347606676
+40,Female,East,Low,DPP-4 Inhibitor,39,0,1,0.5966891305718214
+47,Male,North,Medium,DPP-4 Inhibitor,27,0,1,0.5472461924961354
+67,Female,South,High,Combination Therapy,35,1,0,0.4740231306783082
+27,Male,West,Low,SGLT2 Inhibitor,12,1,0,0.48734375036478966
+52,Female,West,Medium,SGLT2 Inhibitor,39,0,0,0.47318404339669734
+59,Male,North,Medium,DPP-4 Inhibitor,40,0,1,0.5514696774086322
+56,Male,North,Medium,Metformin,12,0,1,0.5615351946748842
+45,Male,West,Medium,Combination Therapy,55,0,0,0.46611987390501347
+36,Male,East,Low,Combination Therapy,71,1,1,0.5805412504364204
+45,Female,South,Medium,SGLT2 Inhibitor,70,0,0,0.45607192882015607
+52,Female,South,Medium,Metformin,87,1,0,0.4279784377200671
+63,Male,East,High,SGLT2 Inhibitor,74,0,0,0.44796557792331065
+62,Male,South,High,Metformin,84,0,0,0.3412666316382179
+52,Male,South,Medium,SGLT2 Inhibitor,1,0,1,0.5282595816265268
+49,Female,East,Medium,Combination Therapy,3,1,1,0.650427974899579
+52,Male,West,Medium,Metformin,88,0,0,0.3832803811912445
+69,Female,West,High,Combination Therapy,43,0,0,0.4396523476316701
+45,Female,North,Medium,SGLT2 Inhibitor,57,0,1,0.5305834087628951
+78,Female,North,High,DPP-4 Inhibitor,55,0,0,0.48662799063608736
+46,Male,East,Medium,SGLT2 Inhibitor,26,0,1,0.5691879468633863
+71,Male,South,High,DPP-4 Inhibitor,18,1,0,0.44107985323902393
+34,Male,South,Low,DPP-4 Inhibitor,85,0,0,0.44141869840205933
+47,Male,North,Medium,SGLT2 Inhibitor,62,1,1,0.5116565024561615
+71,Male,West,High,SGLT2 Inhibitor,23,0,0,0.41106881480234286
+35,Male,East,Low,Metformin,19,0,1,0.5788050691511871
+33,Male,South,Low,SGLT2 Inhibitor,83,0,0,0.44576300567813615
+34,Female,West,Low,DPP-4 Inhibitor,64,0,0,0.4526630727328406
+66,Female,North,High,Metformin,49,0,0,0.45793364045197926
+62,Male,West,High,Combination Therapy,69,0,0,0.3846484013072874
+39,Female,South,Low,DPP-4 Inhibitor,21,0,1,0.5375801141959666
+41,Male,South,Low,Metformin,51,0,0,0.4738967621513412
+26,Female,East,Low,Combination Therapy,83,0,1,0.5680132725134033
+65,Male,West,High,DPP-4 Inhibitor,90,1,0,0.3286358833503087
+39,Female,East,Low,DPP-4 Inhibitor,90,0,1,0.53878113845049
+79,Male,East,High,SGLT2 Inhibitor,70,0,0,0.4775250264864996
+26,Male,North,Low,Metformin,48,0,1,0.5136129569879716
+40,Male,South,Low,Combination Therapy,45,1,1,0.5378057669870081
+29,Male,East,Low,Metformin,76,0,1,0.5057584772490032
+61,Male,East,High,SGLT2 Inhibitor,64,0,0,0.4560093030308298
+63,Female,East,High,SGLT2 Inhibitor,73,0,0,0.46543905958849907
+44,Female,East,Low,SGLT2 Inhibitor,46,0,1,0.598745831134418
+63,Male,South,High,Combination Therapy,73,1,0,0.4093922027954787
+59,Male,East,Medium,Metformin,82,0,1,0.5066489835625256
+77,Male,West,High,SGLT2 Inhibitor,45,0,0,0.39630044653730123
+32,Male,West,Low,Metformin,8,0,0,0.47938619051793513
+59,Male,West,Medium,SGLT2 Inhibitor,85,1,0,0.4166486305696458
+58,Male,East,Medium,DPP-4 Inhibitor,90,0,1,0.5126881034254485
+72,Female,North,High,DPP-4 Inhibitor,10,1,1,0.5278599919002679
+52,Female,South,Medium,DPP-4 Inhibitor,58,0,0,0.4768145006457774
+27,Female,South,Low,Combination Therapy,19,0,1,0.5628360564260544
+57,Male,South,Medium,SGLT2 Inhibitor,14,0,1,0.5215057499916746
+39,Male,West,Low,DPP-4 Inhibitor,83,0,0,0.4231214650708195
+76,Female,West,High,Metformin,59,1,0,0.37616835042044333
+55,Male,West,Medium,DPP-4 Inhibitor,29,0,0,0.4689968894127635
+58,Female,North,Medium,SGLT2 Inhibitor,64,0,1,0.5431189866285251
+69,Male,West,High,Metformin,86,0,0,0.3235196541443268
+74,Male,North,High,SGLT2 Inhibitor,72,1,0,0.448581258226073
+28,Female,East,Low,SGLT2 Inhibitor,1,0,1,0.6229848537272927
+78,Female,West,High,Combination Therapy,30,0,0,0.4682417944570706
+69,Male,East,High,Metformin,65,0,0,0.44721977913455174
+74,Female,North,High,DPP-4 Inhibitor,66,0,0,0.4679635584972838
+43,Female,North,Low,Metformin,2,0,1,0.6070652440040666
+37,Female,East,Low,Metformin,66,0,1,0.5459926912338965
+63,Female,East,High,DPP-4 Inhibitor,43,0,0,0.49547701181284726
+64,Male,East,High,Combination Therapy,8,0,1,0.5618887321884912
+74,Male,West,High,Metformin,54,0,0,0.36312342571325923
+28,Female,South,Low,Combination Therapy,7,0,1,0.5776395923509242
+50,Female,South,Medium,DPP-4 Inhibitor,85,0,0,0.4434537337609155
+25,Male,South,Low,Metformin,52,0,0,0.44771304789400523
+59,Female,West,Medium,SGLT2 Inhibitor,83,1,0,0.4349684038113896
+36,Female,South,Low,DPP-4 Inhibitor,72,0,0,0.47545482207631107
+58,Male,West,Medium,Metformin,75,1,0,0.4063205499873728
+26,Female,West,Low,DPP-4 Inhibitor,82,0,0,0.4203046113608878
+61,Male,West,High,Combination Therapy,62,1,0,0.3906432576971186
+39,Male,East,Low,Combination Therapy,54,0,1,0.6036178937070689
+71,Female,South,High,Combination Therapy,53,1,0,0.4601015632056075
+39,Female,West,Low,Metformin,84,0,0,0.42186980226001414
+50,Male,North,Medium,Combination Therapy,62,0,1,0.5546297797049512
+71,Female,North,High,DPP-4 Inhibitor,32,0,1,0.5015142688709169
+31,Male,North,Low,Metformin,48,0,1,0.5214857806780556
+40,Male,North,Low,DPP-4 Inhibitor,29,0,1,0.5732098481991534
+77,Male,West,High,SGLT2 Inhibitor,83,0,0,0.35612195263933466
+38,Female,South,Low,Combination Therapy,53,1,1,0.5420878507351189
+51,Male,West,Medium,Metformin,41,0,0,0.43289650723973416
+72,Female,South,High,Combination Therapy,26,1,0,0.4920277574588592
+77,Female,East,High,Metformin,30,1,1,0.5155613479487241
+42,Female,West,Low,Metformin,18,0,1,0.5003482245276224
+76,Female,South,High,DPP-4 Inhibitor,64,1,0,0.4141753251463953
+64,Male,North,High,Combination Therapy,82,0,0,0.4599083489459729
+75,Male,West,High,DPP-4 Inhibitor,72,1,0,0.36120397951949434
+59,Female,West,Medium,DPP-4 Inhibitor,70,0,0,0.44574330127603073
+61,Female,North,High,Metformin,64,0,0,0.433440880587837
+36,Male,West,Low,Metformin,28,0,0,0.46320360766578056
+50,Male,South,Medium,DPP-4 Inhibitor,65,0,0,0.44944762748183253
+43,Male,South,Low,Combination Therapy,49,1,1,0.5380253766778601
+41,Male,South,Low,SGLT2 Inhibitor,81,0,0,0.46049794449563225
+76,Male,West,High,Metformin,87,0,0,0.3322537711033524
+59,Male,West,Medium,Combination Therapy,79,0,0,0.4611653720311107
+42,Female,South,Low,Metformin,24,0,1,0.5223488121694343
+78,Female,West,High,SGLT2 Inhibitor,10,0,0,0.4524265233243654
+44,Female,North,Low,Combination Therapy,5,0,1,0.6599444250126613
+50,Female,South,Medium,Combination Therapy,51,0,1,0.5237003148454301
+57,Female,North,Medium,DPP-4 Inhibitor,28,0,1,0.5778671261086679

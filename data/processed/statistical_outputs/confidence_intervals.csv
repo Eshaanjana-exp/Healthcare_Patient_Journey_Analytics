@@ -1,0 +1,2 @@
+metric,sample_size,mean,lower_95_CI,upper_95_CI
+Mean treatment delay (days),658,46.598784194528875,44.623279545535674,48.574288843522076

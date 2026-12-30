@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     Ongoing       0.76      0.52      0.62       103
+Discontinued       0.20      0.41      0.27        29
+
+    accuracy                           0.50       132
+   macro avg       0.48      0.47      0.44       132
+weighted avg       0.64      0.50      0.54       132

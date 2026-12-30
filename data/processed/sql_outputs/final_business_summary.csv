@@ -1,0 +1,9 @@
+Metric,Value
+Total Patients,1000.0
+Patients Started Treatment,658.0
+Treatment Adoption Rate (%),65.8
+Discontinued Patients,145.0
+Discontinuation Rate (%),22.04
+Average Treatment Delay (Days),46.64
+Average Follow-up Completion (%),74.22
+Average Adherence Score,69.67

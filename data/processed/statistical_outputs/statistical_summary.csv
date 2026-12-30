@@ -1,0 +1,8 @@
+Metric,Value
+total_patients,1000.0
+patients_started_treatment,658.0
+treatment_initiation_percentage,65.8
+average_age,52.85
+average_treatment_delay_days,46.6
+average_hba1c,8.51
+average_adherence,69.56
